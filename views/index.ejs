@@ -1,0 +1,17 @@
+<% include ./partials/header.ejs %>
+   
+    <div class="w-full h-screen bg-center  bg-[url(https://plus.unsplash.com/premium_vector-1689096757560-314e2a7a2fe5?w=352&dpr=2&h=367&auto=format&fit=crop&q=60&ixlib=rb-4.1.0)] flex items-center justify-center">
+        <div class="w-[25vw] h-[65vh] bg-white px-4 py-10 rounded-[30px]">
+            <h1 class="text-3xl text-center  font-semibold text-zinc-700 tracking-tighter capitalize leading-none">Welcome to pinterest</h1>
+            <form action="/login" method="post">
+                <input class=" w-full mt-2 px-3 py-2 border  border-gray-300   rounded" type="text" name="username" placeholder="username">
+                <input class=" w-full mt-2 px-3 py-2 border border-gray-300 rounded" type="password" name="password" placeholder="password">
+                <a class="mt-2 front-semibold text-zinc-500 inline-block"  href="#">Forgot password ?</a>
+                <input class=" w-full mt-2 px-3 py-2 bg-red-600 text-white rounded-full" type="submit" value="Login"   >
+                <p class="text-xs font-semibold text-zinc-500 mt-4 w-2/3 mx-auto text-center">By continuing, you agree to Pinterest's Terms of Service and acknowledge you've read our Privacy Policy. Notice at collection.</p>
+            </form>
+            <a class="inline-block mt-7 text-sm font-semibold text-zinc-700 text-center w-full" href="/register">Dont have an account ?</a>
+        </div>
+    </div>
+   
+<% include ./partials/header.ejs %>

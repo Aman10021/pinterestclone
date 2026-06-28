@@ -1,0 +1,25 @@
+<% include ./partials/header.ejs %>
+    <div class="w-full h-screen bg-zinc-300 flex items-center justify-center">
+        <div class="w-[25vw] h-[75vh] bg-white px-4 py-10 rounded-[30px]">
+
+            <h1 class="text-3xl mb-10 text-center  font-semibold text-zinc-700 tracking-tighter capitalize leading-none">
+                Create new Account</h1>
+            <form action="/register" method="post">
+                <input class=" w-full mt-2 px-3 py-2 border border-gray-300 rounded" type="text" name="username"
+                    placeholder="username">
+                <input class=" w-full mt-2 px-3 py-2 border border-gray-300 rounded" type="Email" name="Email"
+                    placeholder="Email">
+                <input class=" w-full mt-2 px-3 py-2 border border-gray-300 rounded" type="password" name="password"
+                    placeholder="password">
+                <input class=" w-full mt-3 px-3 py-2 bg-red-600 text-white rounded-full" type="submit"
+                    value="Create New Account">
+                <p class="text-xs font-semibold text-zinc-500 mt-4 w-2/3 mx-auto text-center">By continuing, you agree
+                    to Pinterest's Terms of Service and acknowledge you've read our Privacy Policy. Notice at
+                    collection.</p>
+            </form>
+            <a class="inline-block mt-7 text-sm font-semibold text-zinc-700 text-center w-full" href="/">Loging Existing
+                Account</a>
+        </div>
+    </div>
+
+    <% include ./partials/footer.ejs %>

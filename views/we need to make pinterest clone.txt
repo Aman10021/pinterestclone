@@ -1,0 +1,18 @@
+we need to make pinterest clone
+
+/ - login and register screen
+/register
+/login
+/profile - profile page with boards
+/feed - feed page with all different pin
+/save/: pinid - save karege pin ko kisi board mein
+/delete/: pinid- delete karege pin ko isi board se 
+/logout
+/edit
+/upload
+
+
+
+<%= post.titel%>
+<%= post.description  %>
+/images/uploads/<%= post.image %>
